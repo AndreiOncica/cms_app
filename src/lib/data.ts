@@ -8,6 +8,6 @@ export async function getUsers() {
 }
 
 export async function getInvoices() {
-    const invoices = await sql`SELECT * FROM s`
+    const invoices = await sql`SELECT * FROM invoices`
     return invoices;
 }
